@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edit this Listing</title>
+    <title>Wander lust</title>
 </head>
 <h3>Edit the listing </h3>
 <body>
         <form method="POST" action="/listings/<%= listing._id %>?_method=PUT">
+            
         <input name="listing[title]" value="<%=listing.title%>" type="text">
         <br> <br>
         <textarea name="listing[description]" ><%=listing.description%></textarea>
